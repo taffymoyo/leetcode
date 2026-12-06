@@ -9,3 +9,15 @@ class Solution:
         
         return count
         
+class Solution:
+    def countCompleteDayPairs(self, hours: List[int]) -> int:
+
+        freq, count = {}, 0
+        
+        for hour in hours:
+            rem = hour % 24
+            needed = (24 - rem) % 24
+            if needed in freq:
+                count += freq[needed]
+            freq[rem] = freq.get(rem, 0) + 1
+        return count
