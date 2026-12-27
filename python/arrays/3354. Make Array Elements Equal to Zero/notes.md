@@ -15,5 +15,5 @@
 - Return the total valid selections.
 
 ## Complexity
-- Time: O(n)  
-- Space: O(1)
+- Time: O(n).  
+- Space: O(1).
